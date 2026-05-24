@@ -1,0 +1,5 @@
+questions/
+images/
+model.pth
+vocab.pth
+ans_vocab.pth
